@@ -1,0 +1,5 @@
+{
+  "name": "SmartInventory AI",
+  "description": "A modern, AI-powered inventory management system capable of handling hundreds of products with entry/exit tracking, smart insights, and Vercel-ready structure.",
+  "requestFramePermissions": []
+}
